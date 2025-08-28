@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>app60-random-even-console</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>app60-random-even-console ⚖️</h1>
+  <p>ボタンを押すと 2〜20 の偶数をランダムにコンソールに表示します</p>
+  <button id="evenBtn">実行</button>
+
+  <script>
+    /*---- 1) DOM参照 ---------------------------*/
+    const evenBtnEl = document.getElementById('evenBtn');
+
+    /*---- 2) 関数 ------------------------------*/
+    // TODO: 2〜20 の偶数（配列 or 計算式）をランダムに選び console.log する関数を作る
+    const evenNumFunc = () => {
+      // ランダムな偶数
+      const randomEvenNumValue = Math.floor(Math.random() * 10) * 2 + 2;
+      console.log(randomEvenNumValue); 
+    };
+
+    /*---- 3) イベント登録 ----------------------*/
+    // TODO: ボタンがクリックされたときに関数を呼び出す
+    evenBtnEl.addEventListener('click', () => {
+      evenNumFunc();
+    });
+  </script>
+</body>
+</html>
